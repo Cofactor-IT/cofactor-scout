@@ -407,23 +407,12 @@
     color: #065F46;
   }
 
-  /* Comment Section */
-  .comment {
-    padding: 16px;
-    background-color: var(--off-white);
+  .alert-info {
+    background-color: #DBEAFE;
+    border: 2px solid var(--teal);
     border-radius: var(--radius-sharp);
-    margin-bottom: 16px;
-  }
-
-  .comment-author {
-    font-family: 'Rethink Sans', sans-serif;
-    font-weight: 600;
-    color: var(--navy);
-  }
-
-  .comment-time {
-    font-size: 14px;
-    color: var(--cool-gray);
+    padding: 16px;
+    color: #1E40AF;
   }
 }
 
